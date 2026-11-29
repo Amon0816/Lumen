@@ -17,8 +17,6 @@ Die Originalfotos werden dabei nicht verändert. Beim Export entsteht ein neues 
 
 ## Installation
 
-Es muss nichts installiert werden.
-
 Gehe in diesem Repository in den Ordner `Versionen` und lade dir die neueste Version herunter. Sollte sie nicht funktionieren, kannst du eine ältere Version ausprobieren.
 
 ## Ausführung
